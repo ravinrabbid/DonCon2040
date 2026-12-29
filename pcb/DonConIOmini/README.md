@@ -12,6 +12,8 @@ You can also try your luck with any generic piezo, in this case you might have t
 
 ## Notes
 
+To tune a single pad, follow its input in the [DonConIOmini schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fravinrabbid%2FDonCon2040%2Fblob%2Fmain%2Fpcb%2FDonConIOmini%2FDonConIOmini.kicad_sch&view=schematic) and locate the corresponding resistor and capacitor on the [PCB layout](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fravinrabbid%2FDonCon2040%2Fblob%2Fmain%2Fpcb%2FDonConIOmini%2FDonConIOmini.kicad_pcb&view=pcb). Both links open in your browser.
+
 - If the sensitivity for a pad feels to low you can try to increase the feedback resistor (R3,R13,R21,R30) of the affected pad for more amplification.
 - You might also get better sensitivity using larger (2.2nF) capacitors for C1,C3,C5 and C7 depending on your drum construction.
 - This board does not use the internal ADCs of the RP2040 since those are pretty noisy and have a static offset of around +25mV. You can however still skip the external ADC and level-shifter and connect the signals directly to ADC pins of the RP2040-Zero if you want to save some cost.
